@@ -2,7 +2,7 @@
 FROM golang:1.27.4 AS go
 
 # update together with .github/workflows/ci.yml
-FROM golangci/golangci-lint:v2.15.0 AS linter
+FROM golangci/golangci-lint:v2.16.0 AS linter
 
 FROM go AS dev
 ENV INSIDE_DEV_CONTAINER=1
