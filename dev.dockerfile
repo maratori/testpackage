@@ -1,5 +1,5 @@
 # update together with .github/workflows/ci.yml and .github/latest-deps/go.mod (for minor version change)
-FROM golang:1.27.4 AS go
+FROM golang:1.27.5 AS go
 
 # update together with .github/workflows/ci.yml
 FROM golangci/golangci-lint:v2.16.0 AS linter
